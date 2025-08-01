@@ -74,9 +74,8 @@ const TravelAgentDashboard = () => {
 const AutonomousTravelAgentPage: React.FC = () => {
   return (
     <CopilotKit
-      // IMPORTANT: Ensure this URL points to your running FastAPI backend
-      runtimeUrl={process.env.NEXT_PUBLIC_COPILOTKIT_RUNTIME_URL}
-      // The `agent` prop is not needed here when using useCoAgent inside
+      runtimeUrl={"/api/copilotkit?langgraph=true"}
+      agent="sample_agent"
     >
       <TravelAgentDashboard />
     </CopilotKit>
